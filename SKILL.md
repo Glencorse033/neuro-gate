@@ -39,4 +39,4 @@ neuro-use openai '{"model": "gpt-4", "messages": [{"role": "user", "content": "H
 
 ## Technical Details
 - **Network**: ARC Testnet (5042002)
-- **Contract**: [Coming to Mainnet]
+- **Contract**: `0x0488fd7608732B1ccEAc5aeEe61eDA5DcF27EcE2`

@@ -22,6 +22,8 @@ Inspired by [circlefin/arc-commerce](https://github.com/circlefin/arc-commerce),
 - Node.js v18+
 
 ### Contract
+Deployed at: `0x0488fd7608732B1ccEAc5aeEe61eDA5DcF27EcE2` (Verified on ArcScan)
+
 ```bash
 forge build
 forge create --rpc-url https://rpc.testnet.arc.network --private-key $KEY src/NeuroGate.sol:NeuroGate
